@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "title": "We trust AI now. We just want someone to blame when it’s wrong.",
+      "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss-8011ccb304dc------2",
+      "date": "Dec 2, 2026",
+      "iso": "2026-12-02",
+      "excerpt": "We keep a human in the loop so the blame has a body to land on. Usage went up. Trust went down. What actually changed is who we expect to answer when it’s…",
+      "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*zQ8sMESJMMelVf84CgkxBg.jpeg"
+    },
     {
       "title": "Future-proofing is dead and AI killed it",
       "link": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02?source=rss-8011ccb304dc------2",
@@ -40,14 +48,6 @@
       "iso": "2026-10-28",
       "excerpt": "The field has blown up and rebuilt itself three times in twenty years. This is the third. Everyone thinks AI is coming for design. The truth is uglier and…",
       "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*a2iNZ8zUu9mUqD6fCTWN2A.jpeg"
-    },
-    {
-      "title": "A founder with a tool is not a founder with a clue",
-      "link": "https://uxdesign.cc/a-founder-with-a-tool-is-not-a-founder-with-a-clue-65bccb0dc2f8?source=rss-8011ccb304dc------2",
-      "date": "Oct 21, 2026",
-      "iso": "2026-10-21",
-      "excerpt": "Somewhere in this room is the one person who can tell if any of it is actually good. AI made everyone else look exactly like them. AI lets a solo founder p…",
-      "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*XcVtMCEX_vCOtBKRxiMXCw.jpeg"
     }
   ]
 }
