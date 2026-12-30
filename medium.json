@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "title": "Nobody Knows Anything",
+      "link": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d?source=rss-8011ccb304dc------2",
+      "date": "Dec 30, 2026",
+      "iso": "2026-12-30",
+      "excerpt": "Every forecast came with total confidence. The confidence was the only consistent part. It takes some skill to get AI predictions wrong in every direction,…",
+      "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*34xPpr4sZntHC5RpvU7-AA.jpeg"
+    },
     {
       "title": "Human-led is a losing brand",
       "link": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8?source=rss-8011ccb304dc------2",
@@ -40,14 +48,6 @@
       "iso": "2026-11-25",
       "excerpt": "France built the most future-proofed thing on the planet and then opposition circumvented it. We have always tried to build things that outlast whatever co…",
       "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*xO_rECibhj3Bjsk0jT5nTQ.jpeg"
-    },
-    {
-      "title": "If AI works from anywhere, why are we commuting to watch it?",
-      "link": "https://uxdesign.cc/if-ai-works-from-anywhere-why-are-we-commuting-to-watch-it-f903012aaa86?source=rss-8011ccb304dc------2",
-      "date": "Nov 18, 2026",
-      "iso": "2026-11-18",
-      "excerpt": "The collaboration they promised, in practice. Companies say it’s about collaboration. That’s garbage. The reality is a room full of people in headphones, d…",
-      "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*F37au71Pq2XfgrOldFF-tg.jpeg"
     }
   ]
 }
